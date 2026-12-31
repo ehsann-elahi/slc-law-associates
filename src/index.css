@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0A0A0C;
+  --color-charcoal: #121216;
+  --color-gold: #C8A253;
+  --color-gold-light: #E2C47A;
+  --color-gold-dark: #8E6D2F;
+  --color-ivory: #FAF8F4;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0A0A0C;
+  color: #F5F2EB;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Signature Lanyard Drop-Bounce Animation (from Reference Portfolio) */
+[data-aos="drop-bounce"] {
+  opacity: 0;
+}
+[data-aos="drop-bounce"].aos-animate {
+  animation: dropBounce 1.2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-280px); opacity: 0; }
+  50% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(-36px); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  90% { transform: translateY(-14px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Subtle metallic gold text gradient */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F3DC9B 0%, #C8A253 48%, #9A7432 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A3222;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8A253;
+}
