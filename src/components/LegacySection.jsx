@@ -44,7 +44,7 @@ const LegacySection = () => {
                 <img
                   src={heroShafiq}
                   alt="Advocate Ch. Muhammad Shafiq Akram Gujjar — 5x Ex-President Bar Association Gojra"
-                  className="w-full h-full object-cover object-[74%_18%]"
+                  className="w-full h-full object-cover object-[84%_15%]"
                 />
               </div>
 

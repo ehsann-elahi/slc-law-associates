@@ -5,8 +5,8 @@ import heroFatherSon from '../assets/hero/hero-father-son.jpg';
 import { leadershipTeam, firmInfo } from '../data/lawFirmData';
 
 const imageMap = {
-  shafiqPoster: { src: heroShafiq, pos: 'object-[74%_18%]' },
-  junaidPortrait: { src: heroJunaid, pos: 'object-[72%_18%]' },
+  shafiqPoster: { src: heroShafiq, pos: 'object-[84%_15%]' },
+  junaidPortrait: { src: heroJunaid, pos: 'object-[82%_15%]' },
 };
 
 const Leadership = () => {
